@@ -9,4 +9,4 @@
 #     without vendoring or publishing the checker on PyPI.
 #   * Dependabot (.github/dependabot.yml) keeps these two lines up to date.
 requests==2.34.2
-cryptography==50.0.2
+cryptography==51.0.1
