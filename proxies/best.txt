@@ -5,8 +5,6 @@ tg://proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5
 tg://proxy?server=45.56.72.215&port=4366&secret=dd344818749bd7ac519130220c25d09000
 tg://proxy?server=us-ohio-aws.matialz.xyz&port=443&secret=eeb6f54361d01784907499436b4061df1c7777772e676f6f676c652e636f6d
 tg://proxy?server=85.133.196.55&port=8443&secret=104462821249bd7ac519130220c25d09
-tg://proxy?server=85.133.196.65&port=8443&secret=104462821249bd7ac519130220c25d09
-tg://proxy?server=85.133.196.50&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=85.133.196.45&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=85.133.219.16&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=87.248.144.221&port=8880&secret=dd1603010200010001fc030386e24c3add
@@ -14,7 +12,9 @@ tg://proxy?server=62.60.184.25&port=8880&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=176.117.107.95&port=443&secret=ddc9f5894548801fde6a4088a10cb73525
 tg://proxy?server=62.60.184.21&port=8880&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=85.133.219.14&port=8443&secret=104462821249bd7ac519130220c25d09
-tg://proxy?server=91.98.110.59&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=62.60.184.60&port=2083&secret=79e344818749bd7ac519130220c25d09
 tg://proxy?server=62.60.223.25&port=8080&secret=104462821249bd7ac519130220c25d09
-tg://proxy?server=85.133.199.88&port=8443&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.196.50&port=8443&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=91.99.169.183&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.196.65&port=8443&secret=104462821249bd7ac519130220c25d09
+tg://proxy?server=great.cipservice.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09
+tg://proxy?server=85.133.196.35&port=8443&secret=104462821249bd7ac519130220c25d09
