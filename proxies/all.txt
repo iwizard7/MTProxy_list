@@ -3,9 +3,9 @@ tg://proxy?server=1.1.1.1.forwarding-co.site&port=443&secret=0000000000000000000
 tg://proxy?server=11.new1.ramkal12.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=113h1.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=115.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
-tg://proxy?server=13.141.18.31&port=443&secret=ee311a6c83a4a8a58cb2f2b319f218f408617a7572652e6d6963726f736f66742e636f6d
 tg://proxy?server=146.103.41.211&port=443&secret=ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d
 tg://proxy?server=146.103.43.30&port=8443&secret=ee3bacb290147085c626fe034e1efcd49d7777772e676f6f676c652e636f6d
+tg://proxy?server=146.103.57.52&port=443&secret=ee3f3029ccbc44a2e45ed7c195017c1dae617a7572652e6d6963726f736f66742e636f6d
 tg://proxy?server=153.121.37.187&port=443&secret=ee7dde448990ba7ed66a9dc8435cbecbb27777772e6d6963726f736f66742e636f6d
 tg://proxy?server=156.9.34.65&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65
 tg://proxy?server=165.245.163.52&port=8443&secret=ee65bd1a5041a89725a89f5b640fb49d6f7777772e636c6f7564666c6172652e636f6d
@@ -19,13 +19,16 @@ tg://proxy?server=172.239.233.230&port=8443&secret=dd104462821249bd7ac519130220c
 tg://proxy?server=176.117.107.102&port=443&secret=ee860fed1d378ae7e84b01e22692c09d617777772e676f6f676c652e636f6d
 tg://proxy?server=176.117.107.238&port=8443&secret=ee9e3c90e109a2ee7751ec6270963b7a717777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=176.117.107.95&port=443&secret=ddc9f5894548801fde6a4088a10cb73525
+tg://proxy?server=176.98.181.232&port=444&secret=bbadf65cfea24fd89cdb7a158f04be41
 tg://proxy?server=17fh.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=185.166.152.208&port=8443&secret=eeda7b196690e0301b21c086c175f9165370312e696b6f726b612e736273
 tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=185.19.40.56&port=4455&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=185.99.135.31&port=4430&secret=ee6f5287d83bff30ca701993886bb4acd67777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=188.40.68.147&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275
 tg://proxy?server=193.23.212.114&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52786170692e6f7a6f6e2e7275
+tg://proxy?server=193.23.212.200&port=443&secret=ee3af44f54fb6bb24e664d38ffb1a7811974696765722e76656c7665746f616b2e776f726b
 tg://proxy?server=193.23.212.221&port=443&secret=eee37d2ac00492bf7c77672c84a4a00c4364756e652e6c69746536342e746f70
 tg://proxy?server=193.23.212.77&port=443&secret=dd616cf892574b078aab3f73e63b8b7df4
 tg://proxy?server=193.23.213.241&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275
@@ -108,7 +111,6 @@ tg://proxy?server=62.60.184.90&port=2096&secret=79e344818749bd7ac519130220c25d09
 tg://proxy?server=62.60.190.11&port=2020&secret=00000000000000000000000000000000
 tg://proxy?server=62.60.190.4&port=2020&secret=00000000000000000000000000000000
 tg://proxy?server=62.60.190.9&port=2020&secret=00000000000000000000000000000000
-tg://proxy?server=62.60.223.20&port=8080&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=62.60.223.25&port=8080&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=62.60.223.30&port=8080&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=62.60.223.35&port=8080&secret=104462821249bd7ac519130220c25d09
@@ -117,6 +119,7 @@ tg://proxy?server=65.21.227.204&port=443&secret=dd79e7010200010007f0030386e24c3a
 tg://proxy?server=65.21.227.250&port=443&secret=dd79e7010200010007f0030386e24c3add
 tg://proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d
 tg://proxy?server=731.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=77.239.115.58&port=443&secret=9b6e088d503dc98d172ef49cc405f537
 tg://proxy?server=79.137.196.223&port=1443&secret=eeee52288a1c9bf20ef3423488f8418c3f087777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=79.137.196.223&port=16443&secret=ee64cb94437cedd507cf9c4d83fbc229287777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=79.137.196.223&port=19443&secret=ee34faea79631cc8b7b884a3d513857e7b7777772e636c6f7564666c6172652e636f6d
@@ -138,7 +141,6 @@ tg://proxy?server=82.22.40.157&port=443&secret=bee9e1dfa688087f34f9418a01800220
 tg://proxy?server=82.27.116.156&port=8888&secret=ee6c3a5ebbbcd7ace6a7b1db29e63cba617777772e6d6963726f736f66742e636f6d
 tg://proxy?server=82.27.116.168&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d
 tg://proxy?server=82.27.77.179&port=25337&secret=eeb575b114ecc83d36fac88d1428c573d27777772e73616d73756e672e636f6d
-tg://proxy?server=84.247.183.97&port=8888&secret=70b0f5304cb7ddb9560f6ad6bc6f80ac
 tg://proxy?server=85.133.196.10&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=85.133.196.35&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=85.133.196.45&port=8443&secret=104462821249bd7ac519130220c25d09
@@ -184,6 +186,7 @@ tg://proxy?server=87.248.144.80&port=2096&secret=79e344818749bd7ac519130220c25d0
 tg://proxy?server=87.248.144.81&port=2083&secret=79e344818749bd7ac519130220c25d09
 tg://proxy?server=87.248.144.92&port=2053&secret=79e344818749bd7ac519130220c25d09
 tg://proxy?server=87.248.149.203&port=2096&secret=79e344818749bd7ac519130220c25d09
+tg://proxy?server=88.198.11.59&port=443&secret=6df09696ed9579bc8a3bb0699d28dc06
 tg://proxy?server=89.22.238.176&port=443&secret=dd5b0c39b910b34d85004e39e29d7399b7
 tg://proxy?server=91.107.140.144&port=443&secret=dd79e7010200010007f0030386e24c3add
 tg://proxy?server=91.107.160.196&port=443&secret=dd79e7010200010007f0030386e24c3add
@@ -223,7 +226,6 @@ tg://proxy?server=canyon.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272
 tg://proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
 tg://proxy?server=cedar.brenktech.com&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf63656461722e6272656e6b746563682e636f6d
 tg://proxy?server=cherry.brenktech.com&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf6368657272792e6272656e6b746563682e636f6d
-tg://proxy?server=cherry.paperteapot.com&port=443&secret=eee13a3b48b7128c8f851c975cf595afd56368657272792e7061706572746561706f742e636f6d
 tg://proxy?server=cherrylark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
 tg://proxy?server=coco.mrdatac.ir&port=443&secret=00000000000000000000000000000000
 tg://proxy?server=cosmos.brenktech.com&port=8443&secret=ee9f58ceb54a574a4997c3d06ae6ae3fa3636f736d6f732e6272656e6b746563682e636f6d
@@ -247,7 +249,6 @@ tg://proxy?server=ember.kelpmoor.xyz&port=8443&secret=ee9c38052c4750fa1cf98a9391
 tg://proxy?server=embercrystal.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c656d6265726372797374616c2e76616c656e6361726f6173742e636f6d
 tg://proxy?server=eshkal-nadare.vasledada.info&port=8443&secret=1603010200010001fc030386e24c3add
 tg://proxy?server=esplanade.poker.unconsecrated.pinoywebtv.com&port=443&secret=ee8704bc882dc9454091bf7b21ea16e76c647a656e2e7275
-tg://proxy?server=event.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
 tg://proxy?server=exiscos.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09
 tg://proxy?server=fable.heronglade.space&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275
 tg://proxy?server=fable.paperteapot.com&port=443&secret=ee1450a7ccbe93c8527fda1cb3541f129b6661626c652e7061706572746561706f742e636f6d
@@ -350,7 +351,6 @@ tg://proxy?server=olivefable.brenktech.com&port=8443&secret=ee9f58ceb54a574a4997
 tg://proxy?server=onyx.silkgalaxy.click&port=8443&secret=ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b
 tg://proxy?server=opalautumn.ashwren.xyz&port=8443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c617574756d6e2e6173687772656e2e78797a
 tg://proxy?server=orchidpixel.paperteapot.com&port=8443&secret=eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d
-tg://proxy?server=p1.arvnovin.cv&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d
 tg://proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
 tg://proxy?server=paydar.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=petalamber.valencaroast.com&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2706574616c616d6265722e76616c656e6361726f6173742e636f6d
@@ -359,13 +359,13 @@ tg://proxy?server=pewo0m.cactostel.site&port=443&secret=dd3fb350b32fe1428eb0a3d4
 tg://proxy?server=pineridge.paperteapot.com&port=443&secret=eee8fbd90e305d245c751fd708c9c21c5b70696e6572696467652e7061706572746561706f742e636f6d
 tg://proxy?server=plum.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31706c756d2e646f726e61766f6c742e636f6d
 tg://proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250
-tg://proxy?server=prairie.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9707261697269652e6272656e6b746563682e636f6d
 tg://proxy?server=prg.telehelp.one&port=443&secret=ee917501d5d540fbf0941b28b4582987c17072672e74656c6568656c702e6f6e65
 tg://proxy?server=pro.trapxan.ir&port=2020&secret=eeae7069c07d0d41772d1c598c955b83d17777772e7370656564746573742e6e6574
 tg://proxy?server=pro.trapxan.ir&port=443&secret=eeae7069c07d0d41772d1c598c955b83d17777772e7370656564746573742e6e6574
 tg://proxy?server=pro.trapxan.ir&port=8080&secret=eeae7069c07d0d41772d1c598c955b83d17777772e7370656564746573742e6e6574
 tg://proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 tg://proxy?server=proxy-daemi-s1.esantion.info&port=443&secret=00000000000000000000000000000000
+tg://proxy?server=proxy.by.nuvira.cx&port=443&secret=eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d
 tg://proxy?server=proxy.vpncitadel.id&port=443&secret=04a421876006fc121651796f14540455
 tg://proxy?server=pub.ultra-fast.cc&port=443&secret=eee7995b4c3c0973002082a77098bed4177075622e756c7472612d666173742e6363
 tg://proxy?server=rako.master.bookmarksman.ir&port=44300&secret=88e462779949db7ec888130660c40c77
