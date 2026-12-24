@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:19:58.713315+00:00",
+  "updated_at": "2026-12-24T08:50:00.228064+00:00",
   "published": true,
   "publish_blocked_reasons": [],
   "sources": [
@@ -28,52 +28,53 @@
   "source_history": {
     "https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt": {
       "kind": "list",
-      "runs": 249,
-      "last_run": "2026-12-24T00:19:58.713315+00:00",
-      "last_ok": "2026-12-24T00:19:58.713315+00:00",
+      "runs": 250,
+      "last_run": "2026-12-24T08:50:00.228064+00:00",
+      "last_ok": "2026-12-24T08:50:00.228064+00:00",
       "last_error": null,
       "last_links_found": 306,
       "last_links_accepted": 306,
       "last_new_endpoints": 300,
-      "total_new_endpoints": 61156,
-      "total_links_accepted": 61482,
-      "ok_runs": 249
+      "total_new_endpoints": 61456,
+      "total_links_accepted": 61788,
+      "ok_runs": 250
     },
     "https://raw.githubusercontent.com/Argh94/Proxy-List/main/MTProto.txt": {
       "kind": "list",
-      "runs": 249,
-      "last_run": "2026-12-24T00:19:58.713315+00:00",
-      "last_ok": "2026-12-24T00:19:58.713315+00:00",
+      "runs": 250,
+      "last_run": "2026-12-24T08:50:00.228064+00:00",
+      "last_ok": "2026-12-24T08:50:00.228064+00:00",
       "last_error": null,
       "last_links_found": 334,
       "last_links_accepted": 334,
       "last_new_endpoints": 124,
-      "total_new_endpoints": 20949,
-      "total_links_accepted": 67806,
-      "ok_runs": 249
+      "total_new_endpoints": 21073,
+      "total_links_accepted": 68140,
+      "ok_runs": 250
     }
   },
   "sources_ok": 2,
   "sources_total": 2,
   "discovered": 424,
   "duplicate_endpoints_removed": 10,
-  "checked_candidates": 294,
-  "skipped_by_cap": 130,
-  "mtproto_verified": 263,
-  "stable_in_window": 465,
+  "checked_candidates": 400,
+  "skipped_by_cap": 24,
+  "mtproto_verified": 365,
+  "stable_in_window": 422,
   "best_published": 20,
-  "blocked_non_public": 2,
+  "blocked_non_public": 3,
   "block_reasons": {
-    "dns_no_addresses": 2
+    "dns_no_addresses": 2,
+    "non_public_address": 1
   },
   "rejected_links": {},
-  "average_rtt_ms": 499.8,
-  "average_check_ms": 608.12,
-  "median_rtt_ms": 457.53,
+  "average_rtt_ms": 691.61,
+  "average_check_ms": 814.7,
+  "median_rtt_ms": 598.23,
   "dns_cache": {
     "hosts": 695,
-    "hits": 123,
-    "misses": 28,
+    "hits": 3,
+    "misses": 206,
     "ttl_hours": 6.0
   },
   "engines": [
