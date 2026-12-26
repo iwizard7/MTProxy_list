@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:58:22.219610+00:00",
+  "updated_at": "2026-12-26T05:50:31.833599+00:00",
   "published": true,
   "publish_blocked_reasons": [],
   "sources": [
@@ -28,29 +28,29 @@
   "source_history": {
     "https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt": {
       "kind": "list",
-      "runs": 256,
-      "last_run": "2026-12-25T23:58:22.219610+00:00",
-      "last_ok": "2026-12-25T23:58:22.219610+00:00",
+      "runs": 257,
+      "last_run": "2026-12-26T05:50:31.833599+00:00",
+      "last_ok": "2026-12-26T05:50:31.833599+00:00",
       "last_error": null,
       "last_links_found": 326,
       "last_links_accepted": 326,
       "last_new_endpoints": 323,
-      "total_new_endpoints": 63487,
-      "total_links_accepted": 63845,
-      "ok_runs": 256
+      "total_new_endpoints": 63810,
+      "total_links_accepted": 64171,
+      "ok_runs": 257
     },
     "https://raw.githubusercontent.com/Argh94/Proxy-List/main/MTProto.txt": {
       "kind": "list",
-      "runs": 256,
-      "last_run": "2026-12-25T23:58:22.219610+00:00",
-      "last_ok": "2026-12-25T23:58:22.219610+00:00",
+      "runs": 257,
+      "last_run": "2026-12-26T05:50:31.833599+00:00",
+      "last_ok": "2026-12-26T05:50:31.833599+00:00",
       "last_error": null,
       "last_links_found": 103,
       "last_links_accepted": 103,
       "last_new_endpoints": 49,
-      "total_new_endpoints": 21532,
-      "total_links_accepted": 69656,
-      "ok_runs": 256
+      "total_new_endpoints": 21581,
+      "total_links_accepted": 69759,
+      "ok_runs": 257
     }
   },
   "sources_ok": 2,
@@ -59,19 +59,19 @@
   "duplicate_endpoints_removed": 3,
   "checked_candidates": 372,
   "skipped_by_cap": 0,
-  "mtproto_verified": 337,
-  "stable_in_window": 486,
+  "mtproto_verified": 342,
+  "stable_in_window": 490,
   "best_published": 20,
   "blocked_non_public": 0,
   "block_reasons": {},
   "rejected_links": {},
-  "average_rtt_ms": 540.36,
-  "average_check_ms": 722.32,
-  "median_rtt_ms": 489.06,
+  "average_rtt_ms": 454.04,
+  "average_check_ms": 616.24,
+  "median_rtt_ms": 403.86,
   "dns_cache": {
     "hosts": 707,
-    "hits": 152,
-    "misses": 25,
+    "hits": 26,
+    "misses": 151,
     "ttl_hours": 6.0
   },
   "engines": [
