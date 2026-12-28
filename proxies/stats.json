@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-28T06:26:01.734991+00:00",
+  "updated_at": "2026-12-28T18:59:25.090142+00:00",
   "published": true,
   "publish_blocked_reasons": [],
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt",
       "ok": true,
-      "bytes": 37577,
-      "links_found": 350,
-      "links_accepted": 350,
-      "endpoints_new": 346,
-      "duplicate_endpoints": 4,
+      "bytes": 36212,
+      "links_found": 339,
+      "links_accepted": 339,
+      "endpoints_new": 337,
+      "duplicate_endpoints": 2,
       "error": null
     },
     {
@@ -19,8 +19,8 @@
       "bytes": 34801,
       "links_found": 353,
       "links_accepted": 353,
-      "endpoints_new": 61,
-      "duplicate_endpoints": 292,
+      "endpoints_new": 99,
+      "duplicate_endpoints": 254,
       "error": null
     }
   ],
@@ -28,52 +28,52 @@
   "source_history": {
     "https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt": {
       "kind": "list",
-      "runs": 265,
-      "last_run": "2026-12-28T06:26:01.734991+00:00",
-      "last_ok": "2026-12-28T06:26:01.734991+00:00",
+      "runs": 266,
+      "last_run": "2026-12-28T18:59:25.090142+00:00",
+      "last_ok": "2026-12-28T18:59:25.090142+00:00",
       "last_error": null,
-      "last_links_found": 350,
-      "last_links_accepted": 350,
-      "last_new_endpoints": 346,
-      "total_new_endpoints": 66540,
-      "total_links_accepted": 66925,
-      "ok_runs": 265
+      "last_links_found": 339,
+      "last_links_accepted": 339,
+      "last_new_endpoints": 337,
+      "total_new_endpoints": 66877,
+      "total_links_accepted": 67264,
+      "ok_runs": 266
     },
     "https://raw.githubusercontent.com/Argh94/Proxy-List/main/MTProto.txt": {
       "kind": "list",
-      "runs": 265,
-      "last_run": "2026-12-28T06:26:01.734991+00:00",
-      "last_ok": "2026-12-28T06:26:01.734991+00:00",
+      "runs": 266,
+      "last_run": "2026-12-28T18:59:25.090142+00:00",
+      "last_ok": "2026-12-28T18:59:25.090142+00:00",
       "last_error": null,
       "last_links_found": 353,
       "last_links_accepted": 353,
-      "last_new_endpoints": 61,
-      "total_new_endpoints": 22272,
-      "total_links_accepted": 72526,
-      "ok_runs": 265
+      "last_new_endpoints": 99,
+      "total_new_endpoints": 22371,
+      "total_links_accepted": 72879,
+      "ok_runs": 266
     }
   },
   "sources_ok": 2,
   "sources_total": 2,
-  "discovered": 407,
-  "duplicate_endpoints_removed": 6,
+  "discovered": 436,
+  "duplicate_endpoints_removed": 4,
   "checked_candidates": 400,
-  "skipped_by_cap": 7,
-  "mtproto_verified": 364,
-  "stable_in_window": 437,
+  "skipped_by_cap": 36,
+  "mtproto_verified": 362,
+  "stable_in_window": 454,
   "best_published": 20,
   "blocked_non_public": 1,
   "block_reasons": {
     "dns_no_addresses": 1
   },
   "rejected_links": {},
-  "average_rtt_ms": 657.68,
-  "average_check_ms": 725.52,
-  "median_rtt_ms": 573.95,
+  "average_rtt_ms": 630.87,
+  "average_check_ms": 806.02,
+  "median_rtt_ms": 520.08,
   "dns_cache": {
-    "hosts": 694,
-    "hits": 3,
-    "misses": 186,
+    "hosts": 701,
+    "hits": 1,
+    "misses": 191,
     "ttl_hours": 6.0
   },
   "engines": [
